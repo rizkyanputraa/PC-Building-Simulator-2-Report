@@ -1,0 +1,6 @@
+{
+  "name": "Pencatat Keuangan PC Building Simulator 2",
+  "description": "Aplikasi pencatat keuangan dan inventaris bengkel PC untuk PC Building Simulator 2 dengan akuntansi sederhana, Neraca, Laba Rugi, analisis pergerakan part, resep rakitan, dan pembuat grafik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
